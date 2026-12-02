@@ -258,7 +258,8 @@ async function loadUserProfile(authUser) {
         .select("*")
         .eq("id", authUser.id)
         .maybeSingle();
-
+console.log("AUTH USER ID:", authUser.id);
+console.log("PROFILE DATA:", data);
     if (error) {
         console.error(error);
         await dbClient.auth.signOut();
