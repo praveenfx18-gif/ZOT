@@ -6783,6 +6783,7 @@ body.logged-in #dashboardScreen {
     visibility: hidden;
     pointer-events: none;
     position: center;
+    margin-top: 350px;
 }
 
 #toast.show {
