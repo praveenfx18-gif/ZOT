@@ -262,7 +262,13 @@ function getRoleName(role) {
 function isSuperAdmin() {
     return currentProfile?.role === "superadmin";
 }
-
+function canViewTransferHistory() {
+    return (
+        isSuperAdmin() ||
+        currentProfile?.role === "zonal" ||
+        currentProfile?.role === "assistant_zonal"
+    );
+}
 function isZonal() {
     return ["zonal", "assistant_zonal"].includes(
         currentProfile?.role
@@ -3694,9 +3700,10 @@ async function renderTransferHistory() {
     return;
 }
     
-    showDataLoader();
+    
     
     try {
+       showDataLoader();
         const { data, error } = await dbClient
             .from("staff_transfers")
             .select("*")
