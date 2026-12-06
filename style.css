@@ -9877,13 +9877,20 @@ z-index: 100;
     }
 }
 
-/* Mobile Sidebar Layer Fix */
+/* Sidebar should stay above Topbar */
+#sidebar,
+.sidebar {
+    z-index: 2000 !important;
+}
+
+main.main-content .topbar {
+    position: relative !important;
+    z-index: 100 !important;
+}
+
+/* Mobile sidebar layer */
 @media screen and (max-width: 768px) {
     #sidebar {
         z-index: 2000 !important;
-    }
-
-    main.main-content .topbar {
-        z-index: 100 !important;
     }
 }
