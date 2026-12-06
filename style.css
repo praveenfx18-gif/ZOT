@@ -9653,3 +9653,170 @@ button[onclick*="loadZotTasks"]:hover {
         0 0 5px rgba(181, 139, 53, 0.16),
         0 3px 10px rgba(49, 91, 67, 0.07) !important;
 }
+/* Topbar top alignment fix */
+main.main-content {
+    padding-top: 0 !important;
+}
+
+main.main-content .topbar {
+    margin-top: 0 !important;
+}
+
+/* ===== ZOT PREMIUM TOPBAR ===== */
+
+.topbar {
+    position: relative;
+top: auto;
+z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+
+    width: 100%;
+    padding: 14px 22px;
+
+    background: rgba(255, 255, 255, 0.96);
+    border-bottom: 1px solid #e5eadf;
+    border-left: 4px solid #397653;
+
+    box-shadow:
+        0 3px 12px rgba(49, 91, 67, 0.08),
+        0 0 8px rgba(181, 139, 53, 0.10);
+
+    box-sizing: border-box;
+}
+
+.topbar-left {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+}
+
+.topbar-left h2 {
+    margin: 0;
+    color: #315b43;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.topbar-left p {
+    margin: 4px 0 0;
+    color: #84918a;
+    font-size: 12px;
+}
+
+.topbar-right {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 16px;
+}
+
+.current-date {
+    padding: 9px 13px;
+    border: 1px solid #e8dfbd;
+    border-radius: 10px;
+    background: #fffdf6;
+    color: #80652b;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* PROFILE BUTTON */
+
+.profile-trigger {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 7px 10px;
+
+    background: #f7faf6;
+    border: 1px solid #e2eadf;
+    border-radius: 12px;
+
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.profile-trigger:hover {
+    background: #edf5ed;
+    border-color: #b58b35;
+    box-shadow: 0 0 9px rgba(181, 139, 53, 0.18);
+}
+
+.profile-arrow {
+    color: #397653;
+    font-size: 17px;
+}
+
+/* NOTIFICATION BUTTON */
+
+.notification-bell {
+    position: relative;
+    width: 42px;
+    height: 42px;
+
+    border: 1px solid #e8dfbd;
+    border-radius: 12px;
+    background: #fffdf6;
+
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.notification-bell:hover {
+    background: #f5f1e4;
+    box-shadow: 0 0 10px rgba(181, 139, 53, 0.20);
+}
+
+/* MOBILE VIEW */
+
+@media screen and (max-width: 600px) {
+    .topbar {
+        padding: 11px 12px;
+        gap: 8px;
+    }
+
+    .topbar-left {
+        gap: 8px;
+    }
+
+    .topbar-left h2 {
+        font-size: 15px;
+    }
+
+    .topbar-left p {
+        font-size: 10px;
+    }
+
+    .topbar-right {
+        gap: 7px;
+    }
+
+    .current-date {
+        padding: 7px 8px;
+        font-size: 10px;
+    }
+
+    .profile-trigger {
+        padding: 5px;
+        gap: 5px;
+    }
+
+    .profile-trigger .profile-info strong {
+        font-size: 11px;
+    }
+
+    .profile-trigger .profile-info span {
+        font-size: 9px;
+    }
+
+    .notification-bell {
+        width: 35px;
+        height: 35px;
+        font-size: 15px;
+    }
+}
