@@ -9894,3 +9894,34 @@ main.main-content .topbar {
         z-index: 2000 !important;
     }
 }
+/* Center KPI accent line on PC */
+@media screen and (min-width: 768px) {
+    .zot-kpi-card .zot-kpi-bottom {
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+        width: 100% !important;
+        text-align: center !important;
+        gap: 8px !important;
+    }
+}
+
+/* KPI Current Records - Center Alignment */
+.zot-kpi-card .zot-kpi-bottom {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 6px !important;
+    width: 100% !important;
+    text-align: center !important;
+}
+
+.zot-kpi-card .zot-kpi-line {
+    display: block !important;
+    width: 38px !important;
+    height: 4px !important;
+    margin: 0 auto !important;
+    border-radius: 20px !important;
+    flex-shrink: 0 !important;
+}
