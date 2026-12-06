@@ -9019,3 +9019,39 @@ button[onclick*="loadZotTasks"]:hover {
         grid-row: 1 / 3 !important;
     }
 }
+/* ZOT - Landscape Dashboard Layout */
+@media screen and (orientation: landscape) and (max-height: 600px) {
+
+    .zot-kpi-grid {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 10px !important;
+    }
+
+    .zot-kpi-card {
+        display: grid !important;
+        grid-template-columns: 38px minmax(0, 1fr) 38px !important;
+        align-items: center !important;
+        text-align: center !important;
+        padding: 8px 12px !important;
+        border-radius: 12px !important;
+    }
+
+    .zot-kpi-card .zot-kpi-top {
+        display: contents !important;
+    }
+
+    .zot-kpi-card .zot-kpi-icon {
+        grid-column: 1 !important;
+        grid-row: 1 / 3 !important;
+    }
+
+    .zot-kpi-card .zot-kpi-top > span {
+        grid-column: 2 !important;
+        grid-row: 1 !important;
+        width: 100% !important;
+        text-align: center !important;
+        justify-self: center !important;
+        font-weight: 800 !important;
+    }
+}
