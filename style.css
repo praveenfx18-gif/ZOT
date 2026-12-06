@@ -9055,3 +9055,58 @@ button[onclick*="loadZotTasks"]:hover {
         font-weight: 800 !important;
     }
 }
+/* Desktop mode - 2 KPI cards per row */
+@media screen and (min-width: 601px) {
+
+    .zot-dashboard .zot-kpi-grid {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 12px !important;
+    }
+
+    .zot-dashboard .zot-kpi-card {
+        min-width: 0 !important;
+        padding: 10px !important;
+    }
+}
+
+/* Mobile portrait - 1 KPI card per row */
+@media screen and (max-width: 600px) {
+
+    .zot-dashboard .zot-kpi-grid {
+        grid-template-columns: 1fr !important;
+    }
+}
+/* ZOT - Fixed Sidebar with Bottom Sign Out */
+
+.sidebar {
+    position: sticky !important;
+    top: 0 !important;
+    align-self: flex-start !important;
+    height: 100vh !important;
+    height: 100dvh !important;
+    max-height: 100vh !important;
+    display: flex !important;
+    flex-direction: column !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+}
+
+/* Sidebar menu scrolls independently */
+.sidebar-nav {
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+}
+
+/* Profile and Sign Out stay at bottom */
+.sidebar-bottom {
+    flex: 0 0 auto !important;
+    margin-top: auto !important;
+    position: relative !important;
+    bottom: auto !important;
+    z-index: 10 !important;
+    background: #071a36 !important;
+    padding-bottom: 12px !important;
+}
