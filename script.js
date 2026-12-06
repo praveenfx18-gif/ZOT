@@ -519,7 +519,7 @@ const allowed = {
         "staff", "addstaff", "reports",
         "backup", "audits", "staffmanagement",
         "cashclosing", "transferhistory",
-        "campusproblems", "myproblems", "leaves"
+        "campusproblems","leaves"
     ],
     
     zonal: [
@@ -527,7 +527,7 @@ const allowed = {
         "staff", "addstaff", "reports",
         "backup", "audits", "staffmanagement",
         "cashclosing", "transferhistory",
-        "campusproblems", "myproblems", "leaves"
+        "campusproblems",  "leaves"
     ],
     
     assistant_zonal: [
@@ -535,13 +535,13 @@ const allowed = {
         "staff", "addstaff", "reports",
         "backup", "audits", "staffmanagement",
         "cashclosing", "transferhistory",
-        "campusproblems", "myproblems", "leaves"
+        "campusproblems", "leaves"
     ],
     
     staff: [
         "overview", "staffattendance", "depositslip",
         "newreport", "myreports", "cashclosing",
-        "daysheet", "campusproblems", "myproblems", "leaves"
+        "daysheet",  "myproblems", "leaves"
     ]
 };
     
@@ -733,7 +733,7 @@ async function goTo(page) {
             "backup", "audits", "staffmanagement",
             "cashclosing", "transferhistory",
             "campusproblems",
-"myproblems","leaves","tasks"
+           "leaves","tasks"
         ],
 
 zonal: [
@@ -741,7 +741,7 @@ zonal: [
     "staff", "addstaff", "reports",
     "backup", "audits", "staffmanagement",
     "cashclosing", "transferhistory",
-    "campusproblems", "myproblems", "leaves","tasks"
+    "campusproblems", "leaves","tasks"
 ],
 
 assistant_zonal: [
@@ -749,7 +749,7 @@ assistant_zonal: [
     "staff", "addstaff", "reports",
     "backup", "audits", "staffmanagement",
     "cashclosing", "transferhistory",
-    "campusproblems", "myproblems", "leaves","tasks"
+    "campusproblems", "leaves","tasks"
 ],
 
         staff: [
@@ -760,7 +760,6 @@ assistant_zonal: [
             "myreports",
             "cashclosing",
             "daysheet",
-            "campusproblems",
 "myproblems","leaves","tasks"
         ]
         
