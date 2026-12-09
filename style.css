@@ -11055,3 +11055,9 @@ z-index: 100;
     color: #ffffff !important;
     font-weight: 700;
 }
+/* Task Management Heading */
+#pageContent h2 {
+    color: #c69b52 !important;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
