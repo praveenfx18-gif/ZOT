@@ -11050,3 +11050,8 @@ z-index: 100;
 #pageContent button {
     font-weight: 650;
 }
+/* Task Management Heading */
+#pageContent h2 {
+    color: #ffffff !important;
+    font-weight: 700;
+}
