@@ -50,7 +50,19 @@ Documentation
 - "RELEASE_CHECKLIST.md" – Release preparation
 - "PROJECT_STRUCTURE.md" – Project structure
 - "MAINTENANCE_SUPPORT_MANUAL.md" – Maintenance and support guidelines
-campus-management.png
+  ## Screenshots
+
+### Dashboard
+![ZOT Dashboard](screenshots/dashboard.png)
+
+### Staff Management
+![Staff Management](screenshots/staff-management.png)
+
+### Reports
+![Reports](screenshots/reports.png)
+
+### Campus Management
+![Campus Management](screenshots/campus-management.png)
 Hosting
 
 The application is hosted using GitHub Pages, with Supabase providing backend services.
