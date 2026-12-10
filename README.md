@@ -53,10 +53,10 @@ Documentation
   ## Screenshots
 
 ### Dashboard
-![ZOT Dashboard](screenshots/dashboard.png)
+![ZOT Dashboard](dashboard.png)
 
 ### Staff Management
-![Staff Management](screenshots/staff-management.png)
+![Staff Management](staff-management.png)
 
 ### Reports
 ![Reports](screenshots/reports.png)
