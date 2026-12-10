@@ -50,7 +50,7 @@ Documentation
 - "RELEASE_CHECKLIST.md" – Release preparation
 - "PROJECT_STRUCTURE.md" – Project structure
 - "MAINTENANCE_SUPPORT_MANUAL.md" – Maintenance and support guidelines
-
+campus-management.png
 Hosting
 
 The application is hosted using GitHub Pages, with Supabase providing backend services.
