@@ -69,7 +69,7 @@ The application is hosted using GitHub Pages, with Supabase providing backend se
 
 Current Version
 
-v1.1.0 – Initial Stable Release
+v1.2.0 – Overall GRN dashboard 
 
 Security Notice
 
